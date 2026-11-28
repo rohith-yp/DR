@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Practice Icon Placeholder">
+  <rect width="32" height="32" rx="6" fill="#315E50" />
+  <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="#D9CBB7" stroke-opacity="0.5" stroke-width="1" />
+  <path d="M16 9v14M9 16h14" stroke="#F7F5EF" stroke-width="2" stroke-linecap="round" />
+</svg>
